@@ -1,0 +1,36 @@
+{
+  "name": "@dashboard/web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend del Dashboard Personal (Next.js 15 App Router).",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "next lint",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "clsx": "2.1.1",
+    "ky": "1.7.4",
+    "next": "15.5.18",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-markdown": "9.0.1",
+    "rehype-sanitize": "6.0.0",
+    "remark-gfm": "4.0.0",
+    "zod": "3.24.1",
+    "zustand": "5.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.0.0",
+    "@types/node": "22.10.7",
+    "@types/react": "19.0.7",
+    "@types/react-dom": "19.0.3",
+    "eslint": "9.18.0",
+    "eslint-config-next": "15.5.18",
+    "tailwindcss": "4.0.0",
+    "typescript": "5.7.3",
+    "vitest": "2.1.8"
+  }
+}

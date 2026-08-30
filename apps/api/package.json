@@ -1,0 +1,56 @@
+{
+  "name": "@dashboard/api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API del Dashboard Personal (NestJS 11 + Fastify 5 + Prisma 6).",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "nest start --watch",
+    "build": "nest build",
+    "start": "node dist/main.js",
+    "lint": "eslint \"src/**/*.ts\"",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prisma:generate": "prisma generate",
+    "db:migrate": "dotenv -e ../../.env -- prisma migrate dev",
+    "db:deploy": "dotenv -e ../../.env -- prisma migrate deploy",
+    "db:seed": "dotenv -e ../../.env -- tsx prisma/seed.ts",
+    "db:reset": "dotenv -e ../../.env -- prisma migrate reset --force",
+    "db:studio": "dotenv -e ../../.env -- prisma studio",
+    "prisma": "dotenv -e ../../.env -- prisma"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@fastify/helmet": "12.0.1",
+    "@fastify/multipart": "9.0.1",
+    "@fastify/static": "8.0.3",
+    "@nestjs/common": "11.0.1",
+    "@nestjs/config": "4.0.0",
+    "@nestjs/core": "11.0.1",
+    "@nestjs/jwt": "11.0.0",
+    "@nestjs/platform-fastify": "11.0.1",
+    "@nestjs/swagger": "11.0.3",
+    "@nestjs/throttler": "6.4.0",
+    "@prisma/client": "6.3.1",
+    "argon2": "0.41.1",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.1",
+    "zod": "3.24.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "11.0.2",
+    "@eslint/js": "9.18.0",
+    "@nestjs/schematics": "11.0.0",
+    "@nestjs/testing": "11.0.1",
+    "@types/node": "22.10.7",
+    "dotenv-cli": "8.0.0",
+    "eslint": "9.18.0",
+    "prisma": "6.3.1",
+    "tsx": "4.19.2",
+    "typescript": "5.7.3",
+    "typescript-eslint": "8.20.0",
+    "vitest": "2.1.8"
+  }
+}
