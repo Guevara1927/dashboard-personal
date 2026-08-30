@@ -6,6 +6,13 @@ wiki de paso a pasos ("Wikiper").
 
 > ¿Primera vez? → sigue **[`PRIMEROS-PASOS.md`](PRIMEROS-PASOS.md)** (guía
 > transversal Linux Ubuntu + Windows).
+>
+> Guías dedicadas:
+> [`POSTGRESQL-EN-UBUNTU.md`](POSTGRESQL-EN-UBUNTU.md) (cómo ver y configurar la
+> base de datos en Linux) ·
+> [`SUBIR-A-GITHUB.md`](SUBIR-A-GITHUB.md) (publicar el proyecto en GitHub).
+>
+> **Nota:** este proyecto **no usa Docker**. PostgreSQL se instala nativo.
 
 ---
 

@@ -86,6 +86,12 @@ pnpm -v   # debe imprimir 10.x
 
 ## 3. Instalar PostgreSQL 17
 
+> **Este proyecto no usa Docker.** PostgreSQL se instala nativo en tu sistema.
+> En Linux **no tiene ninguna interfaz gráfica**: es un servicio en segundo
+> plano. Si no sabes cómo comprobar que funciona, ver qué está pasando o
+> asignar la contraseña, lee **[`POSTGRESQL-EN-UBUNTU.md`](POSTGRESQL-EN-UBUNTU.md)**
+> (guía dedicada, con teoría y solución de problemas).
+
 ### Linux (Ubuntu)
 
 ```bash
@@ -111,6 +117,17 @@ CREATE USER dashboard WITH PASSWORD 'dashboard';
 CREATE DATABASE dashboard OWNER dashboard;
 GRANT ALL PRIVILEGES ON DATABASE dashboard TO dashboard;
 SQL
+```
+
+> `sudo -u postgres psql` entra **sin contraseña** (autenticación *peer* por
+> socket local). La contraseña que defines arriba (`'dashboard'`) es la que
+> usará la aplicación por red. Explicación completa en `POSTGRESQL-EN-UBUNTU.md`.
+
+**Comprobar que quedó bien** (debe decir *"connected to database dashboard as
+user dashboard"*):
+
+```bash
+psql "postgresql://dashboard:dashboard@localhost:5432/dashboard" -c "\conninfo"
 ```
 
 ### Windows (10/11)
